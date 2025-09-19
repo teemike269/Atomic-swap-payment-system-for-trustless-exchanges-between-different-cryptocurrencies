@@ -31,7 +31,6 @@
     created-at: uint
   }
 )
-
 ;; Contract balance tracking
 (define-data-var total-locked uint u0)
 
