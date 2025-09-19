@@ -199,7 +199,6 @@
     (ok secret)
   )
 )
-
 ;; Refund swap after timelock expiry
 (define-public (refund-swap (swap-id (buff 32)))
   (let (
