@@ -60,7 +60,6 @@
     refunder: refunder
   })
 )
-
 ;; Utility functions
 (define-private (get-current-time)
   ;; Use burn-block-height as a proxy for time progression
