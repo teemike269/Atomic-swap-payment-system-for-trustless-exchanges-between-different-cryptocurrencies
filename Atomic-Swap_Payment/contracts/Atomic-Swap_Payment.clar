@@ -166,7 +166,6 @@
     (ok swap-id)
   )
 )
-
 ;; Redeem swap with secret
 (define-public (redeem-swap (swap-id (buff 32)) (secret (buff 32)))
   (let (
