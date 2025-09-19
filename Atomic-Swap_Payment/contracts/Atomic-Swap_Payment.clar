@@ -258,7 +258,6 @@
     ))
   )
 )
-
 ;; Helper function to convert principal to bytes
 (define-private (principal-to-bytes (p principal))
   (match (principal-destruct? p)
