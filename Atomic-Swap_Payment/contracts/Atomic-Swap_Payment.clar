@@ -238,7 +238,6 @@
     (ok true)
   )
 )
-
 ;; Utility function to generate swap ID from inputs
 (define-read-only (generate-swap-id 
   (initiator principal)
