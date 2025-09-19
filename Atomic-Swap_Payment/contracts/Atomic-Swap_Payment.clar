@@ -121,7 +121,6 @@
 )
 
 ;; Public functions
-
 ;; Initiate atomic swap
 (define-public (initiate-swap 
   (swap-id (buff 32))
